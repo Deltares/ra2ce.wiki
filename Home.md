@@ -1,6 +1,6 @@
 Welcome to the ra2ce wiki!
 
-This Wiki is aimed for **collaborators** although it might still be useful for some users. 
+This Wiki is aimed for **collaborators** although it might still be useful for some users. Please refer to the [official documentation](https://deltares.github.io/ra2ce/) for the general usage of Ra2ce!
 
 # Report an error
 
