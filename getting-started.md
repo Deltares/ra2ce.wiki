@@ -21,15 +21,15 @@ Begining to contribute to a repository can be difficult. Hopefully this chapter 
     conda env create -f .config\environment.yml -p .env
     conda activate ra2ce_env
     ```
-    > [!NOTE]
-    > `-p .env` means that the environment will be created at the location `D:\repos\ra2ce\.env`.
+> [!NOTE]
+> `-p .env` means that the environment will be created at the location `D:\repos\ra2ce\.env`.
 
 - Proceed now to install the dependencies:
     ```bash
     poetry install
     ```
-    > [!NOTE]
-    > You should now be able to develop, test and debug `ra2ce`.
+> [!NOTE]
+> You should now be able to develop, test and debug `ra2ce`.
 
 ### With docker development container
 
