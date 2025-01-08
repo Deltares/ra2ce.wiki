@@ -14,7 +14,7 @@ In addition, other branches can also be manually triggered from TeamCity. These 
 
 ## Access permissions
 
-In principle anyone should have `pull` rights (allows to download the docker images), if `push` rights are required please contact our project administrator ([Carles Soriano Pérez](carles.sorianoperez@deltares.nl) or any of the ra2ce team members if not reachable. 
+In principle anyone should have `pull` rights (allows to download the docker images), if `push` rights are required please contact our project administrator ([Carles Soriano Pérez](mailto:carles.sorianoperez@deltares.nl) or any of the ra2ce team members if not reachable. 
 
 Once `push` permissions are granted your local docker machine needs to know of its location, you can do so by simply running the following command:
 

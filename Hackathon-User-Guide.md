@@ -8,7 +8,7 @@ Our hackathons usually consist of workflows as:
 
 Some examples can be found in the [hackathon sessions](https://deltares.github.io/ra2ce/examples/hackathon_sessions.html) documentation.
 
-Based on the personal notes of [Matthias Hauth](matthias.hauth@deltares.nl) we will present here how to:
+Based on the personal notes of [Matthias Hauth](mailto:matthias.hauth@deltares.nl) we will present here how to:
 
 - Build and run a docker image locally,
 - Push said image to the [[Deltares Harbor|Deltares-Harbor]].
