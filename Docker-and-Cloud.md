@@ -30,8 +30,8 @@ At the moment, the `ra2ce` "cloud" infrastructure consists of three main compone
 
 Refer to the following pages for more information on how to deploy the previous aforementioned infrastructures.
 
-- [Kubernetes deployment](https://github.com/Deltares/ra2ce/wiki/Kubernetes-deployment),
-- [Argo deployment](https://github.com/Deltares/ra2ce/wiki/Argo-deployment)
+- [[Kubernetes-deployment|Kubernetes deployment]],
+- [[Argo-deployment|Argo deployment]]
 
 ## Using cloud services
 
@@ -49,8 +49,8 @@ Available cloud services:
 
 In this subsection you can find user guidelines on how to use all of the aforementioned services:
 
-- [Docker User Guide](https://github.com/Deltares/ra2ce/wiki/Docker-User-Guide)
-- [Deltares harbor](https://github.com/Deltares/ra2ce/wiki/Deltares-Harbor)
-- [Deltares HPC](https://github.com/Deltares/ra2ce/wiki/Deltares-HPC)
-- [Hackathon User Guide](https://github.com/Deltares/ra2ce/wiki/Hackathon-User-Guide)
+- [[Docker-User-Guide|Docker User Guide]]
+- [[Deltares-harbor|Deltares harbor]]
+- [[Deltares-HPC|Deltares HPC]]
+- [[Hackathon-User-Guide|Hackathon User Guide]]
 

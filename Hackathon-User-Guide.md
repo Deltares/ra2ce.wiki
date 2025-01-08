@@ -12,9 +12,9 @@ Based on the personal notes of [Matthias Hauth](matthias.hauth@deltares.nl) we w
 
 - Build and run a docker image locally,
 - Push said image to the [[Deltares-Harbor|Deltares Harbor]].
-- Use [[argo_deployment|argo]] to run workflows in the [[kubernetes_deployment|s3 (via kubernetes)]].
+- Use [[argo-deployment|argo]] to run workflows in the [[kubernetes_deployment|s3 (via kubernetes)]].
 
-Keep in mind this documentation could contain information already present in the [setting up infrastructure subsection](https://github.com/Deltares/ra2ce/wiki/).
+Keep in mind this documentation could contain information already present in the [[docker-and-cloud#setting-up-infrastructure|setting up infrastructure subsection]].
 
 ## Build and run a docker image
 
