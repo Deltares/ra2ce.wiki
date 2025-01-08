@@ -21,6 +21,6 @@ RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic version
 
 3. Push the release:
     ```bash
-    git push tags
+    git push --tag
     git push --force
     ```
