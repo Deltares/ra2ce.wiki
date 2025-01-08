@@ -1,6 +1,6 @@
 Begining to contribute to a repository can be difficult. Hopefully this chapter will help you setting up your IDE to allow you to contribute in no time.
 
-## Installation
+## Installation for contributors
 
 ### With a conda distribution
 
