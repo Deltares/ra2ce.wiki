@@ -21,7 +21,7 @@ Keep in mind this documentation could contain information already present in the
 ### Prerequisites
 
 - Have docker desktop installed and the application open (check [[docker user guide (installation)|docker-user-guide#installation]]). 
-- Have the `ra2ce` repository checked out in your machine (check how to install `ra2ce` in [development mode](https://deltares.github.io/ra2ce/installation/installation.html#development-mode).
+- Have the `ra2ce` repository checked out in your machine (check how to install `ra2ce` in [development mode|getting-started#installation].
 - Run a command line using said check-out as your working directory.
 
 ### Steps
