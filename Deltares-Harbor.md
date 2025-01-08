@@ -2,15 +2,15 @@ Deltares provides us with the possibility to publish our docker images to an int
 
 ## Ra2ce containers
 
-This repository is located in `https://containers.deltares.nl/ra2ce/ <https://containers.deltares.nl>`_, and the images get automatically pushed from teamcity when all the tests run correctly following the same format:
+This repository is located in https://containers.deltares.nl/gfs/ra2ce/, and the images get automatically pushed from teamcity when all the tests run correctly following the same format:
 
 - (Merge) commits to `master` produce a new image `ra2ce:latest`.
 - Pushed tags (format `v.MAJOR.Minor.patch`) produce a new image `ra2ce:v_MAJOR_Minor_patch`. 
 - Hackathon branches (`hackathon/branch_name`) produce a new image `ra2ce_hackathon_branch_name:latest`.
 
-They can subsequently be retrieved as `containers.deltares.nl/ra2ce/ra2ce:desired_tag`
+They can subsequently be retrieved as `containers.deltares.nl/gfs/ra2ce/ra2ce:desired_tag`
 
-In addition, other branches can also be manually triggered from TeamCity. These images can be retrieved as `containers.deltares.nl/ra2ce/ra2ce_name_of_the_branch:latest`
+In addition, other branches can also be manually triggered from TeamCity. These images can be retrieved as `containers.deltares.nl/gfs/ra2ce/ra2ce_name_of_the_branch:latest`
 
 ## Access permissions
 
