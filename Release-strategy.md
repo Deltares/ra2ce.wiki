@@ -1,8 +1,8 @@
 RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic versioning](https://semver.org/). A summary on how to increment these values is:
 
-- `{PATCH}`, a patch release occurs for (Bug) fixes, or at the end of a regular sprint where no new features were made.
-- `{MINOR}`, a minor release happens when a new feature has been **fully** implemented (backwards compatible)
-- `{MAJOR}`, a major release means architectural changes that imply incompatibility with previous versions (backwards incompatible). 
+- `{PATCH}`, a patch release occurs for (security-bug) fixes, or at the end of a regular sprint where no new features were made.
+- `{MINOR}`, a minor release happens when a new feature has been **fully** implemented (backwards compatible), usually at the end of a sprint.
+- `{MAJOR}`, a major release means architectural changes that imply incompatibility with previous versions (backwards incompatible), this is released right after said changes are stable in `master`.
 
 # How to release
 
