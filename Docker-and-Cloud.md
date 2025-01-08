@@ -30,8 +30,8 @@ At the moment, the `ra2ce` "cloud" infrastructure consists of three main compone
 
 Refer to the following pages for more information on how to deploy the previous aforementioned infrastructures.
 
-- Kubernetes deployment,
-- Argo deployment
+- [Kubernetes deployment](https://github.com/Deltares/ra2ce/wiki/Kubernetes-deployment),
+- [Argo deployment](https://github.com/Deltares/ra2ce/wiki/Argo-deployment)
 
 # Using cloud services
 
@@ -40,7 +40,7 @@ A variety of different cloud services are available to run ra2ce "on the cloud",
 Available cloud services:
 
 - Ra2ce S3 (Amazon web services, aws).
-  - Allows to run docker containers by using kubernets.
+  - Allows to run docker containers by using kubernetes.
   - Allows to store data to use in the containers.
 - Deltares docker harbor.
   - Allows to push and pull ra2ce docker images.
@@ -49,8 +49,8 @@ Available cloud services:
 
 In this subsection you can find user guidelines on how to use all of the aforementioned services:
 
-- Docker
-- Deltares harbor
-- Deltares HPC
-- Hackathons
+- [Docker User Guide](https://github.com/Deltares/ra2ce/wiki/Docker-User-Guide)
+- [Deltares harbor](https://github.com/Deltares/ra2ce/wiki/Deltares-Harbor)
+- [Deltares HPC](https://github.com/Deltares/ra2ce/wiki/Deltares-HPC)
+- [Hackathon User Guide](https://github.com/Deltares/ra2ce/wiki/Hackathon-User-Guide)
 
