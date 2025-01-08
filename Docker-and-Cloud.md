@@ -1,3 +1,5 @@
+# Docker and cloud
+
 In this section we explore the multiple possibilities regarding 'cloud running'. For such purpose we have documentation covering two different concepts:
 
 - Setting up infrastructure.
@@ -12,7 +14,7 @@ In this section we explore the multiple possibilities regarding 'cloud running'.
       - installation and deployment of cloud services,
       - running `ra2ce` on different cloud services.
 
-# Setting up infrastructure
+## Setting up infrastructure
 
 At the moment, the `ra2ce` "cloud" infrastructure consists of three main components:
 
@@ -26,14 +28,14 @@ At the moment, the `ra2ce` "cloud" infrastructure consists of three main compone
    - "Orchestrates" how a workflow will be run in the s3 using kubernetes.
    - Workflows are `*.yml` files describing the node types and resources to use at each step of a cloud run.
 
-## Infrastructure deployment
+### Infrastructure deployment
 
 Refer to the following pages for more information on how to deploy the previous aforementioned infrastructures.
 
 - [Kubernetes deployment](https://github.com/Deltares/ra2ce/wiki/Kubernetes-deployment),
 - [Argo deployment](https://github.com/Deltares/ra2ce/wiki/Argo-deployment)
 
-# Using cloud services
+## Using cloud services
 
 A variety of different cloud services are available to run ra2ce "on the cloud", both internal and external to Deltares facilities. Here we list the ones we have tested and therefore can provide (certain) support.
 
@@ -45,7 +47,7 @@ Available cloud services:
 - Deltares docker harbor.
   - Allows to push and pull ra2ce docker images.
 
-## Cloud services guidelines
+### Cloud services guidelines
 
 In this subsection you can find user guidelines on how to use all of the aforementioned services:
 
