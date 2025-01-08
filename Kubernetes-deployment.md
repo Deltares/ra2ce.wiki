@@ -2,7 +2,7 @@
 
 This guide outlines the steps to deploy an Amazon EKS cluster using Terraform. The Terraform configuration provided here automates the setup process, making it easier to create and manage an EKS cluster on AWS.
 
-# Prerequisites
+## Prerequisites
 
 Before deploying the EKS cluster, ensure you have the following prerequisites:
 
@@ -10,7 +10,7 @@ Before deploying the EKS cluster, ensure you have the following prerequisites:
 - Terraform installed on your local machine. You can download it from [terraform official website](https://www.terraform.io/downloads.html) and follow the installation instructions.
 - AWS CLI configured with appropriate credentials. You can install and configure AWS CLI by following [the official user guidelines](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html).
 
-# Deployment Steps
+## Deployment Steps
 
 Follow these steps to deploy the Amazon EKS cluster:
 
@@ -51,7 +51,7 @@ Follow these steps to deploy the Amazon EKS cluster:
     kubectl get svc
     ```
 
-# Clean Up
+## Clean Up
 
 To avoid incurring unnecessary costs, remember to clean up the resources once you're done using the EKS cluster:
 
@@ -62,11 +62,11 @@ To avoid incurring unnecessary costs, remember to clean up the resources once yo
 2. **Manual Clean Up:**
   - Ensure all resources associated with the EKS cluster are deleted from the AWS Management Console, including EKS cluster, EC2 instances, security groups, etc.
 
-# Further Customization
+## Further Customization
 
 You can either configure the terraform template to add other node groups or follow this documentation to use EKSCTL:
 
-## Nodegroups
+### Nodegroups
 
 The `nodegroups` that are currently available within AWS EKS are:
 
