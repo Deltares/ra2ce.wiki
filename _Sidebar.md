@@ -1,12 +1,12 @@
 Chapters:
 - [Home](https://github.com/Deltares/ra2ce/wiki)
-- [Release strategy](https://github.com/Deltares/ra2ce/wiki/Release-strategy)
-- [Docker and cloud](https://github.com/Deltares/ra2ce/wiki/Docker-and-Cloud)
-  - [Infrastructure](https://github.com/Deltares/ra2ce/wiki/Docker-and-Cloud#infrastructure-deployment)
-    - [Kubernetes deployment](https://github.com/Deltares/ra2ce/wiki/Kubernetes-deployment)
-    - [Argo deployment](https://github.com/Deltares/ra2ce/wiki/Argo-deployment)
-  - [Cloud services](https://github.com/Deltares/ra2ce/wiki/Docker-and-Cloud#cloud-services-guidelines)
-    - [Docker User Guide](https://github.com/Deltares/ra2ce/wiki/Docker-User-Guide)
-    - [Deltares harbor](https://github.com/Deltares/ra2ce/wiki/Deltares-Harbor)
-    - [Deltares HPC](https://github.com/Deltares/ra2ce/wiki/Deltares-HPC)
-    - [Hackathon User Guide](https://github.com/Deltares/ra2ce/wiki/Hackathon-User-Guide)
+- [[Release strategy|Release-strategy]]
+- [[Docker and cloud|Docker-and-Cloud]]
+  - [[Infrastructure|Docker-and-Cloud#infrastructure-deployment]]
+    - [[Kubernetes deployment|Kubernetes-deployment]]
+    - [[Argo deployment|Argo-deployment]]
+  - [[Cloud services|Docker-and-Cloud#cloud-services-guidelines]]
+    - [[Docker User Guide|Docker-User-Guide]]
+    - [[Deltares harbor|Deltares-Harbor]]
+    - [[Deltares HPC|Deltares-HPC]]
+    - [[Hackathon User Guide|Hackathon-User-Guide]]
