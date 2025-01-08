@@ -1,0 +1,26 @@
+RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic versioning](https://semver.org/). A summary on how to increment these values is:
+
+- `{PATCH}`, a patch release occurs for (Bug) fixes, or at the end of a regular sprint where no new features were made.
+- `{MINOR}`, a minor release happens when a new feature has been **fully** implemented (backwards compatible)
+- `{MAJOR}`, a major release means architectural changes that imply incompatibility with previous versions (backwards incompatible). 
+
+# How to release
+
+1. Create (and afterwards polish) the `changelog.md`:
+    ```bash
+    cz changelog --unreleased-version="v<x>.<y>.<z>"
+    ```
+    where `x`, `y`, `z` are the major, minor, patch version (e.g. v1.0.3).
+
+2. Update the version and create a tag:
+    ```bash
+    cz bump --increment <increment_type>
+    ```
+    where `increment_type` is `MAJOR`, `MINOR` or `PATCH`, depending on the impact of the release.
+    Note the resulting version should be identical to the one given in the previous step.
+
+3. Push the release:
+    ```bash
+    git push tags
+    git push --force
+    ```
