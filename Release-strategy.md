@@ -6,7 +6,7 @@ RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic version
 
 # How to release
 
-1. Create (and afterwards polish) the `changelog.md`:
+1. Create (and afterwards polish) the `changelog.md` draft entry with the changes for the upcoming release:
     ```bash
     cz changelog
     ```
