@@ -45,7 +45,7 @@ Available cloud services:
 - Deltares docker harbor.
   - Allows to push and pull ra2ce docker images.
 
-## Guidelines
+## Cloud services guidelines
 
 In this subsection you can find user guidelines on how to use all of the aforementioned services:
 
