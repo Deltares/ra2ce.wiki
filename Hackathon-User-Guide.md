@@ -6,22 +6,22 @@ Our hackathons usually consist of workflows as:
 - Running `ra2ce` analysis based on the "n" overlayed hazard network(s).
 - Collecting results (post-processing).
 
-Some examples can be found in the :ref:`hackathon_sessions` documentation.
+Some examples can be found in the [hackathon sessions](https://deltares.github.io/ra2ce/examples/hackathon_sessions.html) documentation.
 
 Based on the personal notes of [Matthias Hauth](matthias.hauth@deltares.nl) we will present here how to:
 
 - Build and run a docker image locally,
-- Push said image to the [[Deltares-Harbor|Deltares Harbor]].
-- Use [[argo-deployment|argo]] to run workflows in the [[kubernetes_deployment|s3 (via kubernetes)]].
+- Push said image to the [[Deltares Harbor|Deltares-Harbor]].
+- Use [[argo|Argo-deployment]] to run workflows in the [[s3 (via kubernetes)|kubernetes-deployment]].
 
-Keep in mind this documentation could contain information already present in the [[docker-and-cloud#setting-up-infrastructure|setting up infrastructure subsection]].
+Keep in mind this documentation could contain information already present in the [[setting up infrastructure subsection|docker-and-cloud#setting-up-infrastructure]].
 
 ## Build and run a docker image
 
 ### Prerequisites
 
-- Have docker desktop installed and the application open (check introduction of [[docker-user-guide|docker_user_guide_installation]]). 
-- Have the `ra2ce` repository checked out in your machine (check how to install `ra2ce` in :ref:`install_ra2ce_devmode`).
+- Have docker desktop installed and the application open (check [[docker user guide (installation)|docker-user-guide#installation]]). 
+- Have the `ra2ce` repository checked out in your machine (check how to install `ra2ce` in [development mode](https://deltares.github.io/ra2ce/installation/installation.html#development-mode).
 - Run a command line using said check-out as your working directory.
 
 ### Steps
@@ -58,17 +58,18 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
 
 ### Prerequisites
 
-- Have rights to publish on the registry (check :ref:`deltares_harbor_access_rights`).
+- Have rights to publish on the registry (check the section [[Deltares Harbor (access permissions)|Deltares-Harbor#access-permissions]]).
 
 ### Steps
 
 - We (re)build the image with the correct registry prefix.
     ```bash
     cd ra2ce 
-    Docker build -t containers.deltares.nl/ra2ce/ra2ce:matthias_test .
+    Docker build -t containers.deltares.nl/ra2ce/ra2ce:user_test .
     ```  
-    > [!note]
-    > registry_name/project_name/container_name:tag_name
+    
+> [!NOTE]
+> registry_name/project_name/container_name:tag_name
  
 - You can check again whether the image is correctly built with any of the following commands: 
 
@@ -88,9 +89,9 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
 
 ### Prerequisites
 
-- Have kubectl installed (:ref:`docker_user_guide_installation`)
-- Have argo installed (:ref:`argo_local_installation`)
-- Have aws installed (You can install and configure AWS CLI by following `the official user guidelines <https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html>`_)
+- Have [[kubectl installed|Docker-User-Guide#installation]].
+- Have [[argo installed|Argo-deployment#local-installation]].
+- Have aws installed (You can install and configure AWS CLI by following [the official user guidelines](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html))
 
 ### Steps
 
@@ -101,7 +102,7 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
     region=eu-west-1 
     ```
 
-2. Go to https://deltares.awsapps.com/start/#/?tab=accounts :
+2. Go to <https://deltares.awsapps.com/start/#/?tab=accounts> :
     - You will see the `RA2CE` aws project, click on it.
     - Select now `Access keys`, a pop-up will show
     - Copy the content of option 2, the `Copy` button will do it for you. It should be something like:
@@ -123,18 +124,18 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
         aws_session_token={a_session_token}
         ```
 
-    > [!warning]
-    > These credentials need to be refreshed EVERY 4 hours! 
+> [!warning]
+> These credentials need to be refreshed EVERY 4 hours! 
 
 4. We will now modify `C:\Users\{you_username}\.kube\config`
     ```bash
     aws eks --region eu-west-1 update-kubeconfig --name ra2ce-cluster 
     ```
-    > [!note]
-    > `aws eks update-kubeconfig --region {region-code} --name {my-cluster}`
+> [!NOTE]
+> `aws eks update-kubeconfig --region {region-code} --name {my-cluster}`
     
-    > [!warning]
-    > This step has not been entirely verified as for now we were not able to generate the required data in a 'clean' machine. Instead we copy & pasted the data in a machine where it was already properly configured.
+> [!WARNING]
+> This step has not been entirely verified as for now we were not able to generate the required data in a 'clean' machine. Instead we copy & pasted the data in a machine where it was already properly configured.
 
 5. Now we forward the kubernetes queue status to our local argo:
     ```bash
@@ -142,22 +143,20 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
     ```
 
 6. It should now be possible to access your local argo in https://localhost:2746.
-
     - An authentication token will be required, you can request it via command line:
         ```bash
         argo auth token
         ```
-
     - Copy and paste it.
-        > [!note]
-        > This authentication code expires within 15 minutes, you will have to refresh it multiple times.
+> [!NOTE]
+> This authentication code expires within 15 minutes, you will have to refresh it multiple times.
 
     - If you don't want to do this you can always get the current status with:
         ```bash   
         kubectl get pods -n argo
         ```    
-        > [!note]
-        > ``-n argo`` means namespace argo.
+> [!NOTE]
+> ``-n argo`` means namespace argo.
 
 7. Submit a workflow
     - Navigate to the location of your `.yml` (or `.yaml`) workflow.
