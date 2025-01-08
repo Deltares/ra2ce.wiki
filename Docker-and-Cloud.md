@@ -1,5 +1,3 @@
-# Docker and cloud
-
 In this section we explore the multiple possibilities regarding 'cloud running'. For such purpose we have documentation covering two different concepts:
 
 - Setting up infrastructure.

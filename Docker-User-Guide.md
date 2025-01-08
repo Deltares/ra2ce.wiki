@@ -1,5 +1,3 @@
-# Docker user guide
-
 This user guide introduces how to run Ra2ce in a public cloud environment.
 
 ## Installation

@@ -1,5 +1,3 @@
-# Deltares HPC User Guide
-
 This user guide introduces how to run Ra2ce in a HPC environment.
 The HPC environment will need to support Docker containers. Not every HPC environment will, but the Deltares H7 HPC does.
 

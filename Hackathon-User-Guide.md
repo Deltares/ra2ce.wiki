@@ -1,7 +1,4 @@
-Hackathon User Guide
-====================
-
-This chapter explores the setting up of your local machine to run ``ra2ce`` in a typical "hackathon" case.
+This chapter explores the setting up of your local machine to run `ra2ce` in a typical "hackathon" case.
 Our hackathons usually consist of workflows as:
 
 - Data collection.
