@@ -8,9 +8,9 @@ RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic version
 
 1. Create (and afterwards polish) the `changelog.md`:
     ```bash
-    cz changelog --unreleased-version="v<x>.<y>.<z>"
+    cz changelog
     ```
-    where `x`, `y`, `z` are the major, minor, patch version (e.g. v1.0.3).
+    > You can also try with `--unreleased-version="v<x>.<y>.<z>"` where `x`, `y`, `z` are the major, minor, patch version (e.g. v1.0.3). This, however, might bring problems when trying to execute step 2.
 
 2. Update the version and create a tag:
     ```bash
