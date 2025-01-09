@@ -4,19 +4,16 @@ Begining to contribute to a repository can be difficult. Hopefully this chapter 
 
 ### With a conda distribution
 
-> [!IMPORTANT] 
->In compliance with Deltares open-source policy it is required to use either `miniforge` or `micromamba` as they both have conda-forge as the default package channel. If you wish to use another conda distribution please make sure the default channel is set to conda-forge to avoid issues with Deltares open-source policy.
-
-- Install (or [[migrate|Migrating-your-development-environment#miniforge-conda]]) [miniforge](https://github.com/conda-forge/miniforge) / [micromamba](https://mamba.readthedocs.io/en/latest/installation/micromamba-installation.html)
+1. [[Install|setting-up-development-environment#install-miniforge]] (or [[migrate|setting-up-development-environment#migrate-miniforge]])
     - Ensure the `conda` command was added to your `PATH` environment variables to enable command line execution.
 
-- clone the [ra2ce repository](https://github.com/Deltares/ra2ce.git) in your preffered local direcotry (we will use as example `D:\repos\ra2ce`).
+2. Clone the [ra2ce repository](https://github.com/Deltares/ra2ce.git) in your preffered local direcotry (we will use as example `D:\repos\ra2ce`).
 
-- Navigate via command line to the checkout:
+3. Navigate via command line to the checkout:
     ```bash
     cd <to the main repository RA2CE folder>
     ```
-- Now create and activate the development environment:
+4. Now create and activate the development environment:
     ```bash
     conda env create -f .config\environment.yml -p .env
     conda activate ra2ce_env
@@ -24,7 +21,7 @@ Begining to contribute to a repository can be difficult. Hopefully this chapter 
 > [!NOTE]
 > `-p .env` means that the environment will be created at the location `D:\repos\ra2ce\.env`.
 
-- Proceed now to install the dependencies:
+5. Proceed now to install the dependencies:
     ```bash
     poetry install
     ```
