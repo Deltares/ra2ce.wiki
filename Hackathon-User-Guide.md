@@ -71,24 +71,24 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
 - We (re)build the image with the correct registry prefix.
     ```bash
     cd ra2ce 
-    Docker build -t containers.deltares.nl/ra2ce/ra2ce:user_test .
+    Docker build -t containers.deltares.nl/gfs/ra2ce/ra2ce:user_test .
     ```  
     
 > [!NOTE]
-> registry_name/project_name/container_name:tag_name
+> registry_name/gfs/project_name/container_name:tag_name
  
 - You can check again whether the image is correctly built with any of the following commands: 
 
     ```bash
-    docker run -it containers.deltares.nl/ra2ce/ra2ce:user_test 
-    docker run -it containers.deltares.nl/ra2ce/ra2ce:user_test bash 
-    docker run -it containers.deltares.nl/ra2ce/ra2ce:user_test python -c "import ra2ce; print(ra2ce.__version__)"
+    docker run -it containers.deltares.nl/gfs/ra2ce/ra2ce:user_test 
+    docker run -it containers.deltares.nl/gfs/ra2ce/ra2ce:user_test bash 
+    docker run -it containers.deltares.nl/gfs/ra2ce/ra2ce:user_test python -c "import ra2ce; print(ra2ce.__version__)"
     ```
 
 - Then push to the online registry: 
 
     ```bash
-    docker push containers.deltares.nl/ra2ce/ra2ce:user_test 
+    docker push containers.deltares.nl/gfs/ra2ce/ra2ce:user_test 
     ```
  
 # Publish a docker image via TeamCity
@@ -109,7 +109,13 @@ To avoid having to go through all the steps of the [previous section](#manually-
     1. In the `<All branches>` dropdown, find and select your branch.
     2. Click on the "Deploy" button.
         - If you do not see or do not have access to it please contact a project admin or ask them to do so for you.
-    3. The build should be queued, and after a while it will publish your docker image to <containers.deltares.nl/gfs/ra2ce_{the_formatted_name_of_your_branch}>
+    3. The build should be queued, and after a while it will publish your docker image to `containers.deltares.nl/gfs/ra2ce_{the_formatted_name_of_your_branch}`
+
+| ![publish_docker_image_tc_config](https://github.com/user-attachments/assets/17e844f2-f6fa-4a9d-a903-db660b3e859f) |
+|-|
+| Screenshot of TeamCity configuration for Publish docker image [Deltares Harbor]|
+
+
 
 ## Branch name formatting
 
