@@ -4,7 +4,7 @@ Begining to contribute to a repository can be difficult. Hopefully this chapter 
 
 ### With a conda distribution
 
-1. [[Install|setting-up-development-environment#install-miniforge]] (or [[migrate|setting-up-development-environment#migrate-miniforge]])
+1. [[Install|setting-up-a-dev-environment#install-miniforge]] (or [[migrate|setting-up-a-dev-environment#migrate-miniforge]])
     - Ensure the `conda` command was added to your `PATH` environment variables to enable command line execution.
 
 2. Clone the [ra2ce repository](https://github.com/Deltares/ra2ce.git) in your preffered local direcotry (we will use as example `D:\repos\ra2ce`).
