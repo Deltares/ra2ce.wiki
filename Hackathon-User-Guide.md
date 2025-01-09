@@ -10,11 +10,17 @@ Some examples can be found in the [hackathon sessions](https://deltares.github.i
 
 Based on the personal notes of [Matthias Hauth](mailto:matthias.hauth@deltares.nl) we will present here how to:
 
-- Build and run a docker image locally,
-- Push said image to the [[Deltares Harbor|Deltares-Harbor]].
-- Use [[argo|Argo-deployment]] to run workflows in the [[s3 (via kubernetes)|kubernetes-deployment]].
+1. Manually publish a docker image,
+    1. Build and run a docker image locally,
+    2. Push said image to the [[Deltares Harbor|Deltares-Harbor]].
+2. Publish a docker image via TeamCity.
+3. Use [[argo|Argo-deployment]] to run workflows in the [[s3 (via kubernetes)|kubernetes-deployment]].
+
+Alternatively, you may skip steps 1 and 2 and instead create a docker image via teamcity using a feature branch.
 
 Keep in mind this documentation could contain information already present in the [[setting up infrastructure subsection|docker-and-cloud#setting-up-infrastructure]].
+
+# Manually publish a docker image
 
 ## Build and run a docker image
 
@@ -85,15 +91,44 @@ $ docker run -it ra2ce:latest python -c "import ra2ce; print(ra2ce.__version__)"
     docker push containers.deltares.nl/ra2ce/ra2ce:user_test 
     ```
  
-## Use argo workflows
+# Publish a docker image via TeamCity
 
-### Prerequisites
+To avoid having to go through all the steps of the [previous section](#manually-publish-a-docker-image) we offer the possibility to run a TeamCity configuration that will do all of those steps automatically for us.
+
+## Prerequisites
+
+- Publish a new `ra2ce` [branch](https://github.com/Deltares/ra2ce/branches)
+    - We recommend you having a short and clear branch name, check [branch name formatting](#branch-name-formatting).
+- Have access to `ra2ce` [TeamCity configuration](https://dpcbuild.deltares.nl/project/Ra2ce?mode=builds)
+
+## Steps
+
+1. Check if your published branch is picked up by the [Ra2ce - Continuous integration](https://dpcbuild.deltares.nl/project/Ra2ce_ContinuousIntegration?mode=builds) build.
+2. Verify both [Run (all) tests](https://dpcbuild.deltares.nl/buildConfiguration/Ra2ce_Ra2ceContinuousIntegration_DockerTestRunAllTests?mode=branches) and [Build deliverables](https://dpcbuild.deltares.nl/buildConfiguration/Ra2ce_DockerTestBuildDeliverables?mode=branches)  are successful, otherwise fix the reported problems before proceeding to step 3.
+3. Go to [Publish docker image [Deltares Harbor]](https://dpcbuild.deltares.nl/buildConfiguration/Ra2ce_Ra2ceContinuousIntegration_PublishDockerImageDeltaresHarbor?mode=branches).
+    1. In the `<All branches>` dropdown, find and select your branch.
+    2. Click on the "Deploy" button.
+        - If you do not see or do not have access to it please contact a project admin or ask them to do so for you.
+    3. The build should be queued, and after a while it will publish your docker image to <containers.deltares.nl/gfs/ra2ce_{the_formatted_name_of_your_branch}>
+
+## Branch name formatting
+
+We automatically publish the branch by converting its name into lowercase and replacing the characters ` `, `/` and `-` with `_`. So `hackathon/2024-11-15` would be published as `containers.deltares.nl/gfs/ra2ce_hackathon_2024_11_15`.
+
+We recommend therefore having clear short names. Otherwise your docker image could become unnecessarily long.
+
+It is also prefferred having the first part of the branch `hackathon`in our case, describing the nature of the branch (other examples are `feat`, `fix`, `docs`) and the second part the concrete case being tackled.
+
+
+# Use argo workflows
+
+## Prerequisites
 
 - Have [[kubectl installed|Docker-User-Guide#installation]].
 - Have [[argo installed|Argo-deployment#local-installation]].
 - Have aws installed (You can install and configure AWS CLI by following [the official user guidelines](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-install.html))
 
-### Steps
+## Steps
 
 1. In `C:\Users\{you_username}\.aws`, modify `config`, so that: 
 
