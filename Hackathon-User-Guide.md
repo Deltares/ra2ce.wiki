@@ -109,17 +109,15 @@ To avoid having to go through all the steps of the [previous section](#manually-
     1. In the `<All branches>` dropdown, find and select your branch.
     2. Click on the "Deploy" button.
         - If you do not see or do not have access to it please contact a project admin or ask them to do so for you.
-    3. The build should be queued, and after a while it will publish your docker image to `containers.deltares.nl/gfs/ra2ce_{the_formatted_name_of_your_branch}`
+    3. The build should be queued, and after a while it will publish your docker image to `containers.deltares.nl/gfs/ra2ce:{the_formatted_name_of_your_branch}`
 
 | ![publish_docker_image_tc_config](https://github.com/user-attachments/assets/17e844f2-f6fa-4a9d-a903-db660b3e859f) |
 |-|
 | Screenshot of TeamCity configuration for Publish docker image [Deltares Harbor]|
 
-
-
 ## Branch name formatting
 
-We automatically publish the branch by converting its name into lowercase and replacing the characters ` `, `/` and `-` with `_`. So `hackathon/2024-11-15` would be published as `containers.deltares.nl/gfs/ra2ce_hackathon_2024_11_15`.
+We automatically publish the branch by converting its name into lowercase and replacing the characters ` `, `/` and `-` with `_`. So `hackathon/2024-11-15` would be published as `containers.deltares.nl/gfs/ra2ce:hackathon_2024_11_15`.
 
 We recommend therefore having clear short names. Otherwise your docker image could become unnecessarily long.
 
