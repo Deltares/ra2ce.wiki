@@ -15,7 +15,7 @@ Begining to contribute to a repository can be difficult. Hopefully this chapter 
     ```
 4. Now create and activate the development environment:
     ```bash
-    conda env create -f .config\environment.yml -p .env
+    conda env create -f .devcontainer\environment.yml -p .env
     conda activate ra2ce_env
     ```
 > [!NOTE]
