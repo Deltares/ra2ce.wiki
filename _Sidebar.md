@@ -4,6 +4,7 @@ Chapters:
   - [[Development installation|installation-for-contributors]]
   - [[Design principles|design-principles]]
   - [[Implementation decisions|implementation-decisions]]
+  - [[Writing documentation|writing-documentation]]
   - [[Writing tests|writing-tests]]
 - [[Release strategy|Release-strategy]]
 - [[Docker and cloud|Docker-and-Cloud]]
