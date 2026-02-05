@@ -27,4 +27,4 @@ docker login -u <<deltares_email>> -p <<cli_secret>>
 To push your image just run your usual `docker push` command but do not forget to correctly tag your image with the ra2ce repository `containers.deltares.nl/ra2ce/name_of_your_mage:desired_tag`.
 
 > [!NOTE]  
-> In order to make sure your custom branch is being picked up, we recommend bumping its version manually, if you have installed the `conda` environment you should be able to run the [commitizen](https://commitizen-tools.github.io/commitizen/) bump line `cz bump --devrelease your_custom_release_number`.
+> In order to make sure your custom branch is being picked up, we recommend bumping its version manually with the bump line `cz bump --devrelease your_custom_release_number`.
