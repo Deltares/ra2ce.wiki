@@ -1,7 +1,10 @@
 Chapters:
 - [Home](https://github.com/Deltares/ra2ce/wiki)
-- [[Getting started|Getting-started]]
-  - [[Development installation|Getting-started#installation-for-contributors]]
+- [[Getting started for contributors|Getting-started]]
+  - [[Development installation|installation-for-contributors]]
+  - [[Design principles|design-principles]]
+  - [[Implementation decisions|implementation-decisions]]
+  - [[Writing tests|writing-tests]]
 - [[Release strategy|Release-strategy]]
 - [[Docker and cloud|Docker-and-Cloud]]
   - [[Infrastructure|Docker-and-Cloud#infrastructure-deployment]]

@@ -6,7 +6,7 @@ This Wiki is aimed for **collaborators** although it might still be useful for s
 
 To provide a more structured experience to this wiki, we advise navigating through the chapters rather than through loose pages:
 
-- [[Getting started|Getting-started]]
+- [[Getting started for contributors|Getting-started]]
 - [[Release strategy|Release-strategy]]
 - [[Docker and cloud|Docker-and-Cloud]]
 
