@@ -4,9 +4,9 @@
 > [!NOTE]
 > Do not hesitate to contact one of our project administrators if you encounter problems or have doubts on how to proceed.
 
-Begining to contribute to a repository can be difficult. Hopefully this chapter will help you setting up your IDE to allow you to contribute in no time.
+Beginning to contribute to a repository can be difficult. Hopefully this chapter will help you setting up your IDE to allow you to contribute in no time.
 
-## With a Ptyhon distribution
+## With a Python distribution
 
 If you feel like you do not want to [develop with Pixi](#with-a-pixi-distribution) you should still be able to do so under a 'vanilla' python distribution, hopefully these steps will help you:
 
