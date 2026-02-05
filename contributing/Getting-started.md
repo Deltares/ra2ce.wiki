@@ -6,11 +6,12 @@ In addition to the content of this file, please check our [[design principles|De
 
 Please follow these guidelines to make contributing to this project easier:
 
-1. Please report to us if you wish to collaborate via creating an issue at https://github.com/Deltares/ra2ce/issues.
-2. Use both black and isort (included in the development dependencies) for code formatting.
-3. Use google docstrings format for documenting your methods and classes (see more in [[writing documentation|writing-documentation]]).
-4. New code should come along with new tests verifying its functionality (see more in [[Writing tests|writing-tests]].)
-5. New additions (bug fixes, features, etc) can be done through Pull Requests. Before merging they will be subject to the Continuous Integration builds as well as a code review.
+1. Please report to us if you wish to collaborate via mail or by creating an issue at https://github.com/Deltares/ra2ce/issues.
+2. Follow our [[installation for contributors|installation-for-contributors]] guidelines.
+3. Use both black and isort (included in the development dependencies) for code formatting.
+4. Use google docstrings format for documenting your methods and classes (see more in [[writing documentation|writing-documentation]]).
+5. New code should come along with new tests verifying its functionality (see more in [[Writing tests|writing-tests]].)
+6. New additions (bug fixes, features, etc) can be done through Pull Requests. Before merging they will be subject to the Continuous Integration builds as well as a code review.
 
 
 ## Types of Contributions
