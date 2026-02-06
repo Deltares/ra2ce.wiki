@@ -7,7 +7,7 @@ Chapters:
   - [[Writing documentation|writing-documentation]]
   - [[Writing tests|writing-tests]]
 - [[Release strategy|Release-strategy]]
-  - [[Supported python versions]Release-strategy#supported-python-versions]
+  - [[Supported python versions|Release-strategy#supported-python-versions]]
 - [[Docker and cloud|Docker-and-Cloud]]
   - [[Infrastructure|Docker-and-Cloud#infrastructure-deployment]]
     - [[Kubernetes deployment|Kubernetes-deployment]]
