@@ -28,17 +28,34 @@ After each development sprint (around two or three per year) we like to make a f
     git push --tag
     git push --force
     ```
-# Supported python versions
+## Supported python versions
 
 We aim for ra2ce to be in line with the current supported versions of Python, an overview of their release strategy can be found in their [active Python releases](https://www.python.org/downloads/). At the moment of writing these are the supported versions and when will our support drop (in line with the aformentioned Python strategy)
 
-> [!Important]
-> Work in progress
+### Python version support schedule
 
-| Python version | Ra2ce version | Date of introduction | Ends of support |
-| ------ | ----- | ------ | ------ | 
-| `3.10` | `0.4` | < 2022 | 2024.Q4|
-| `3.11` | `1.0.0` | 2025.Q1 | 2027.Q4 |
-| `3.12` | `1.1.0` | 2026.Q1 | 2028.Q4 |
-| `3.13` | `1.1.0` | 2026.Q1 | 2029.Q4 |
+Ordered from newest to oldest.
+
+| Python versions | From Ra2ce version | Date of introduction | Ends of support |
+| ------ | ----- | ------ | ------ |
 | `3.14` | tba | tba | tba |
+| `3.13` | `1.2.0` | 2026.Q1 | 2029.Q4 |
+| `3.12` | `1.2.0` | 2026.Q1 | 2028.Q4 |
+| `3.11` | `1.0.0` | 2025.Q1 | 2027.Q4 |
+| `3.10` | `0.4` | 2022.Q3 | 2025.Q1|
+| `3.9` | `0.1.1` | 2022.Q3 | 2023.Q2 |
+| `3.8` | `0.1.1` | 2022.Q3 | 2023.Q2 |
+| `>=3.5, <3.9` | `0.0.1` | 2021.Q2 | 2021.Q3|
+
+### Python version Ra2ce support
+
+Ordered from newest to oldest.
+
+| Ra2ce version | `3.14` | `3.13` | `3.12` | `3.11` | `3.10` | `<3.10` |
+| ----- | ----- | ----- | ----- | ----- | ----- | ----- |
+| `1.2.0` | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| `1.1.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| `1.0.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| `>=0.4.0, <1.0.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: |
+| `0.1.1` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | `>=3.8, <3.10` |
+| `0.0.1` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | `>=3.5, <3.9` |
