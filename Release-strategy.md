@@ -4,7 +4,11 @@ RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic version
 - `{MINOR}`, a minor release happens when a new feature has been **fully** implemented (backwards compatible), usually at the end of a sprint.
 - `{MAJOR}`, a major release means architectural changes that imply incompatibility with previous versions (backwards incompatible), this is released right after said changes are stable in `master`.
 
-# How to release
+## When to release
+
+After each development sprint (around two or three per year) we like to make a formal release of our `master` branch to 'pin point' the achieved progress. In addition, architectural changes (check also [supported python versions](#supported-python-versions) or critical bugs can result in a direct release (not necessarily related to a sprint).
+
+## How to release
 
 1. Create (and afterwards polish) the `changelog.md` draft entry with the changes for the upcoming release:
     ```bash
@@ -24,3 +28,17 @@ RA2CE versions follow the format `v{MAJOR}.{MINOR}.{PATCH}` of [semantic version
     git push --tag
     git push --force
     ```
+# Supported python versions
+
+We aim for ra2ce to be in line with the current supported versions of Python, an overview of their release strategy can be found in their [active Python releases](https://www.python.org/downloads/). At the moment of writing these are the supported versions and when will our support drop (in line with the aformentioned Python strategy)
+
+> [!Important]
+> Work in progress
+
+| Python version | Ra2ce version | Date of introduction | Ends of support |
+| ------ | ----- | ------ | ------ | 
+| `3.10` | `0.4` | < 2022 | 2024.Q4|
+| `3.11` | `1.0.0` | 2025.Q1 | 2027.Q4 |
+| `3.12` | `1.1.0` | 2026.Q1 | 2028.Q4 |
+| `3.13` | `1.1.0` | 2026.Q1 | 2029.Q4 |
+| `3.14` | tba | tba | tba |
