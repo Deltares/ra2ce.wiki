@@ -12,18 +12,23 @@ After each development sprint (around two or three per year) we like to make a f
 
 1. Create (and afterwards polish) the `changelog.md` draft entry with the changes for the upcoming release:
     ```bash
-    cz changelog
+    pixi run -e dev cz changelog
     ```
     > You can also try with `--unreleased-version="v<x>.<y>.<z>"` where `x`, `y`, `z` are the major, minor, patch version (e.g. v1.0.3). This, however, might bring problems when trying to execute step 2.
 
-2. Update the version and create a tag:
+2. Update the version and create a tag with a specific increment type (check step 3 for automatic increment):
     ```bash
-    cz bump --increment <increment_type>
+    pixi run -e dev cz bump --increment <increment_type>
     ```
     where `increment_type` is `MAJOR`, `MINOR` or `PATCH`, depending on the impact of the release.
-    Note the resulting version should be identical to the one given in the previous step.
+    Note the resulting version **should be identical** to the one given in the previous step.
 
-3. Push the release:
+3. Update the version and create a tag an automatic increment type. This will be the desired option if you want commitizen to estimate what is the most optimal bump:
+    ```bash
+    pixi run -e dev cz bump
+    ```
+
+4. Push the release:
     ```bash
     git push --tag
     git push --force
@@ -38,7 +43,7 @@ Ordered from newest to oldest.
 
 | Python versions | From Ra2ce version | Date of introduction | Ends of support |
 | ------ | ----- | ------ | ------ |
-| `3.14` | tba | tba | tba |
+| `3.14` | `1.2.0` | 2026.Q1 | 2030.Q4 |
 | `3.13` | `1.2.0` | 2026.Q1 | 2029.Q4 |
 | `3.12` | `1.2.0` | 2026.Q1 | 2028.Q4 |
 | `3.11` | `1.0.0` | 2025.Q1 | 2027.Q4 |
@@ -53,7 +58,7 @@ Ordered from newest to oldest.
 
 | Ra2ce version | `3.14` | `3.13` | `3.12` | `3.11` | `3.10` | `<3.10` |
 | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| `1.2.0` | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
+| `1.2.0` | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | `1.1.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | `1.0.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: | :heavy_multiplication_x: |
 | `>=0.4.0, <1.0.0` | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_multiplication_x: | :heavy_check_mark: | :heavy_multiplication_x: |
