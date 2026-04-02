@@ -23,5 +23,7 @@ In addition, we encourage you to extend our current documentation and examples t
 To locally validate your documentation changes, simply run `pixi run -e docs build-docs`, 
 you may then navigate to `docs\build\html` and open the `index.html` file in your preferred internet browser.
 
+If you prefer working with a conda environment, run `sphinx-build -b html . _build/html` when you are in the /docs folder.
+
 > [!NOTE]
 > Risk Assessment and Adaptation for Critical infrastructurE could always use more documentation, whether as part of the official Risk Assessment and Adaptation for Critical infrastructurE docs, in docstrings, or even on the web in blog posts, articles, and such.
